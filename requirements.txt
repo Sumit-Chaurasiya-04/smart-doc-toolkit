@@ -1,0 +1,16 @@
+streamlit
+pypdf
+pandas
+sentence-transformers
+faiss-cpu
+openpyxl
+fpdf
+pytest
+flake8
+numpy
+scikit-learn
+matplotlib
+plotly
+packaging
+transformers
+torch --index-url https://download.pytorch.org/whl/cpu
